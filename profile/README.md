@@ -2,7 +2,7 @@
 
 WQC is an open-source protocol for decentralized quantum computation: consumer hardware runs useful circuits and proves the work with zk-STARKs.
 
-A public **testnet is planned for Q4 2026**. The repositories miners need to join it are public now.
+The public **testnet is open**. Create an account in the [testnet console](https://testnet.world-qc.io) to submit circuits or run a node; balances there are test balances, not mainnet funds. The repositories miners need are public.
 
 ## Start here
 
